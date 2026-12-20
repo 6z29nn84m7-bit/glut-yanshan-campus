@@ -1,0 +1,59 @@
+校貌与历史影像
+学校校园景观  https://glut.edu.cn/xxgk/xyjg.htm
+雁山校区图集  https://www.glut.edu.cn/info/1148/21279.htm
+景观大道与校门  https://www.glut.edu.cn/info/1073/36936.htm
+文化景观  https://www.glut.edu.cn/info/1134/20669.htm
+建筑专题  https://www.glut.edu.cn/info/1078/2622.htm
+学校标识  https://www.glut.edu.cn/xxgk/xxbs.htm
+研究生入学指南附图  https://yjsy.glut.edu.cn/guilinligongdaxue2023jishuoshiyanjiushengxinshengruxuebaodaoxuzhi8.15.pdf#page=17
+
+图书馆与教学楼
+馆舍风貌  https://lib.glut.edu.cn/info/1039/1050.htm
+图书馆改造与书展  https://lib.glut.edu.cn/info/1058/4763.htm
+图书馆志愿服务照片  https://hjxy.glut.edu.cn/info/1048/14131.htm
+图书馆工程公告  https://www.glut.edu.cn/info/1073/39073.htm
+图书馆入口  https://lib.glut.edu.cn/info/1052/3578.htm
+智慧中心规划总平面  https://hqjt.glut.edu.cn/info/1096/4457.htm
+智慧中心项目资料  https://www.glut.edu.cn/info/1073/32436.htm
+校方建设回顾  https://www.glut.edu.cn/info/1073/41793.htm
+
+宿舍、球场与体育馆
+5 号研究生宿舍  https://hqjt.glut.edu.cn/info/1096/4456.htm
+30、31 号楼  https://hqjt.glut.edu.cn/info/1097/4488.htm
+32 号楼  https://hqjt.glut.edu.cn/info/1097/4487.htm
+34 号楼位置附图  https://hqjt.glut.edu.cn/info/1064/4591.htm
+公寓进度  https://hqjt.glut.edu.cn/info/1065/4640.htm
+体育场地  https://tyjxb.glut.edu.cn/cgsz.htm
+综合体育馆  https://hqjt.glut.edu.cn/info/1097/4490.htm
+后勤场地照片  https://hqjt.glut.edu.cn/info/1065/4959.htm
+场地更新报道  https://www.glut.edu.cn/info/1073/42361.htm
+
+地理底图与地形
+© OpenStreetMap contributors  https://www.openstreetmap.org/relation/21036190
+开放地图版权说明  https://www.openstreetmap.org/copyright
+ODbL 1.0  https://opendatacommons.org/licenses/odbl/1-0/
+Mapzen Terrain Tiles / AWS  https://registry.opendata.aws/terrain-tiles/
+地形数据来源与署名  https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+Esri World Imagery 外观比对  https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9
+
+天空环境贴图
+Kloofendal 48d Partly Cloudy  https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+Kloofendal Overcast  https://polyhaven.com/a/kloofendal_overcast_puresky
+Qwantani Dusk 2  https://polyhaven.com/a/qwantani_dusk_2_puresky
+Poly Haven · CC0  https://polyhaven.com/license
+
+配乐与导出
+在线短片《风起雁山》采用原创管弦乐、打击乐、钢琴和合成环境音。乐器样本经截取、移调、滤波、包络处理及混响后用于合奏，未使用现成歌曲。
+钢琴样本 Salamander Grand Piano V3 by Alexander Holm, CC BY 3.0.
+资料  https://github.com/Tonejs/audio/blob/master/salamander/README
+音源  https://tonejs.github.io/audio/salamander/
+授权  https://creativecommons.org/licenses/by/3.0/
+弦乐、竖琴与木管样本 VSCO 2 Community Edition by Versilian Studios, CC0 1.0.
+录音 Sam Gossner、Simon Dalzell。素材版本 440300901dfe9275fd84e0b7763af1f8443ae62e。
+资料  https://github.com/sgossner/VSCO-2-CE
+授权  https://creativecommons.org/publicdomain/zero/1.0/
+
+使用范围
+校园几何由公开资料整理与建模推估而成，比例、位置等以学校实际情况为准。本模型与影片为独立三维可视化作品。校名、题字及校徽相关标识归学校所有。
+数据包内的 site.json 为衍生平面地理数据库，按 ODbL 1.0 提供。分享工程、出图或影片时请保留地理数据来源，含配乐的作品也请保留音源署名与授权链接。
+模型使用校方照片作结构和颜色参考，未把校园照片嵌入材质或视频替代模型。学校及地图服务方未参与制作或审定本项目。
